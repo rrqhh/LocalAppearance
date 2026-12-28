@@ -1,0 +1,48 @@
+[
+  {
+    "Author": "LocalAppearance",
+    "Name": "外見とボイス ｜ 設定と試聴",
+    "InternalName": "LocalAppearance",
+    "AssemblyVersion": "0.6.0.0",
+    "DalamudApiLevel": 15,
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/rrqhh/LocalAppearance",
+    "Punchline": "外見・ボイスの候補確認と手動 WAV 試聴。ゲームへの適用は無効。",
+    "Description": "0.6.0 検証版。/lookphase2 で NPC・デザインの下書き、対象別のボイス設定と確認ができます。外見変更とゲーム音声の置換は無効です。観測版とは同時に起動できません。FFXIV 公式の外部ツール禁止方針に注意してください。",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/0e136710603c97d46124eb118fbce07f0d636cc8/packages/0.6.0/LocalAppearance.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/0e136710603c97d46124eb118fbce07f0d636cc8/packages/0.6.0/LocalAppearance.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/0e136710603c97d46124eb118fbce07f0d636cc8/packages/0.6.0/LocalAppearance.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadCount": 0,
+    "LastUpdate": "1798481479",
+    "Tags": [
+      "LocalAppearance",
+      "Japanese"
+    ],
+    "Changelog": "0.6.0　選択中の対象の再確認とエモート・戦闘別の音声候補確認を追加。外見変更とゲーム音声の置換は無効です。"
+  },
+  {
+    "Author": "LocalAppearance",
+    "Name": "外見とボイス ｜ 通知の観測",
+    "InternalName": "LocalAppearanceObserver",
+    "AssemblyVersion": "0.6.0.0",
+    "DalamudApiLevel": 15,
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/rrqhh/LocalAppearance",
+    "Punchline": "通知の件数と受信順を手動で確認する検証版。外見と音声の適用なし。",
+    "Description": "0.6.0 検証版。/laobserve で手動観測の画面を開きます。設定・試聴版との同時起動は不可。実ゲームでの検証は未実施です。FFXIV 公式の外部ツール禁止方針に注意してください。",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/0e136710603c97d46124eb118fbce07f0d636cc8/packages/0.6.0/LocalAppearanceObserver.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/0e136710603c97d46124eb118fbce07f0d636cc8/packages/0.6.0/LocalAppearanceObserver.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/0e136710603c97d46124eb118fbce07f0d636cc8/packages/0.6.0/LocalAppearanceObserver.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadCount": 0,
+    "LastUpdate": "1798481479",
+    "Tags": [
+      "LocalAppearance",
+      "Japanese"
+    ],
+    "Changelog": "0.6.0　単独起動の通知観測版。実ゲームでの動作は未確認です。"
+  }
+]
