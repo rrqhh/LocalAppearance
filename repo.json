@@ -3,46 +3,46 @@
     "Author": "LocalAppearance",
     "Name": "外見とボイス ｜ 設定と試聴",
     "InternalName": "LocalAppearance",
-    "AssemblyVersion": "0.6.0.0",
+    "AssemblyVersion": "0.7.0.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/rrqhh/LocalAppearance",
-    "Punchline": "外見・ボイスの候補確認と手動 WAV 試聴。ゲームへの適用は無効。",
-    "Description": "0.6.0 検証版。/lookphase2 で NPC・デザインの下書き、対象別のボイス設定と確認ができます。外見変更とゲーム音声の置換は無効です。観測版とは同時に起動できません。FFXIV 公式の外部ツール禁止方針に注意してください。",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/0e136710603c97d46124eb118fbce07f0d636cc8/packages/0.6.0/LocalAppearance.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/0e136710603c97d46124eb118fbce07f0d636cc8/packages/0.6.0/LocalAppearance.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/0e136710603c97d46124eb118fbce07f0d636cc8/packages/0.6.0/LocalAppearance.zip",
+    "Punchline": "手動の試着リンクと WAV 差し替え比較。ゲーム内の自動適用・音声置換は無効。",
+    "Description": "0.7.0 検証版。本体だけで使用できます。/lookphase2 で装備リンクの表示、NPC・デザインの下書き、自他別 WAV の比較ができます。プレイヤーの外見とゲーム音声は変更しません。旧観測版の起動中は待機します。公式は外部ツールの使用を禁止しています。",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/97b9ac95242563300f30a8e42ca1a60687e9fbd9/packages/0.7.0/LocalAppearance.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/97b9ac95242563300f30a8e42ca1a60687e9fbd9/packages/0.7.0/LocalAppearance.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/97b9ac95242563300f30a8e42ca1a60687e9fbd9/packages/0.7.0/LocalAppearance.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": "1798481479",
+    "LastUpdate": 1798499405,
     "Tags": [
       "LocalAppearance",
       "Japanese"
     ],
-    "Changelog": "0.6.0　選択中の対象の再確認とエモート・戦闘別の音声候補確認を追加。外見変更とゲーム音声の置換は無効です。"
+    "Changelog": "0.7.0　観測版の併用時とコマンド重複時の起動エラーを修正。試着用リンク、手元の WAV の自他別比較を追加。検証機能は初期 OFF。外見の直接適用とゲーム音声の置換は未実装です。"
   },
   {
     "Author": "LocalAppearance",
     "Name": "外見とボイス ｜ 通知の観測",
     "InternalName": "LocalAppearanceObserver",
-    "AssemblyVersion": "0.6.0.0",
+    "AssemblyVersion": "0.7.0.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/rrqhh/LocalAppearance",
-    "Punchline": "通知の件数と受信順を手動で確認する検証版。外見と音声の適用なし。",
-    "Description": "0.6.0 検証版。/laobserve で手動観測の画面を開きます。設定・試聴版との同時起動は不可。実ゲームでの検証は未実施です。FFXIV 公式の外部ツール禁止方針に注意してください。",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/0e136710603c97d46124eb118fbce07f0d636cc8/packages/0.6.0/LocalAppearanceObserver.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/0e136710603c97d46124eb118fbce07f0d636cc8/packages/0.6.0/LocalAppearanceObserver.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/0e136710603c97d46124eb118fbce07f0d636cc8/packages/0.6.0/LocalAppearanceObserver.zip",
+    "Punchline": "本体が起動中なら待機。単独時に通知件数を手動で観測する補助版です。",
+    "Description": "0.7.0 補助版。通常の設定や試聴に追加導入は不要です。/laobserve で通知件数と受信順を確認。本体を優先し、同時には観測しません。公式は外部ツールの使用を禁止しています。",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/97b9ac95242563300f30a8e42ca1a60687e9fbd9/packages/0.7.0/LocalAppearanceObserver.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/97b9ac95242563300f30a8e42ca1a60687e9fbd9/packages/0.7.0/LocalAppearanceObserver.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/97b9ac95242563300f30a8e42ca1a60687e9fbd9/packages/0.7.0/LocalAppearanceObserver.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": "1798481479",
+    "LastUpdate": 1798499405,
     "Tags": [
       "LocalAppearance",
       "Japanese"
     ],
-    "Changelog": "0.6.0　単独起動の通知観測版。実ゲームでの動作は未確認です。"
+    "Changelog": "0.7.0　本体が起動中は通知の購読を停止し、待機します。旧版で同時起動時に発生した初期化エラーを修正しました。"
   }
 ]
