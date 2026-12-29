@@ -1,10 +1,26 @@
-# LocalAppearance 0.7.0
+# LocalAppearance
+
+## 0.9.0 独立・対象限定検証版
+
+**許可された検証環境専用です。** 通常版 Glamourer 経由で選択した人の外見を一回だけ適用し、自分・他者の既存ボイス ID を個別に変更できます。初期 OFF。実機の描画・発声は未確認です。ボイスは実行中のキャラクター情報に直接書き込むため、異常終了や変更が残るリスクがあります。外見は自動復元しません。[公式の外部ツール方針](https://jp.finalfantasyxiv.com/lodestone/topics/detail/33dc2350ac49e2155dbc0c76ed2cdd78262e2f39)を確認し、公式サービスでは使用しないでください。
+
+[0.9.0 の導入・操作・停止手順と制限事項](packages/0.9.0-scoped/Guide-ja.md) を先に確認してください。検証版専用の Dalamud リポジトリ URL は次の通りです。
+
+```text
+https://raw.githubusercontent.com/rrqhh/LocalAppearance/main/repo-scoped.json
+```
+
+旧版と同じ内部名です。既存のプラグインや設定の置換を防ぐため、両方の配布 URL を同じ環境に登録しないでください。通常の `repo.json` は 0.7.0 のままです。
+
+---
+
+## 旧版 LocalAppearance 0.7.0
 
 Dalamud API 15 向けの検証版です。**プレイヤーの外見を直接変更する機能と、ゲーム中のボイスを差し替える機能は未実装です。** 本版で確認できるのは、装備リンクからの手動試着とローカル WAV の比較です。実際のゲーム内での起動・描画・音声出力は未検証です。
 
 FFXIV 公式は外部ツールの使用を禁止しています。作成や頒布にも規約上のリスクがあります。公式サービスでは使用せず、検証は明示的な許可がある環境に限定してください。[外部ツールに関する公式方針](https://jp.finalfantasyxiv.com/lodestone/topics/detail/33dc2350ac49e2155dbc0c76ed2cdd78262e2f39) ・ [公式 FAQ](https://support.jp.square-enix.com/faqarticle.php?id=5381&kid=68094&la=0)
 
-## Dalamud カスタムプラグインリポジトリ
+### 0.7.0 専用の Dalamud カスタムプラグインリポジトリ
 
 ```text
 https://raw.githubusercontent.com/rrqhh/LocalAppearance/main/repo.json
