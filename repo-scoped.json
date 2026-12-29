@@ -3,7 +3,7 @@
     "Author": "LocalAppearance",
     "Name": "LocalAppearance ｜ 外見とボイス（独立・一括検証版）",
     "InternalName": "LocalAppearance",
-    "AssemblyVersion": "0.9.6.0",
+    "AssemblyVersion": "0.9.6.1",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "他プレイヤーの外見・声を全員または種族・性別別に設定。自分の声は独立。初期 OFF。",
@@ -11,17 +11,17 @@
     "CanUnloadAsync": false,
     "AcceptsFeedback": false,
     "RepoUrl": "https://github.com/rrqhh/LocalAppearance",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/3edaf35b7640fd057acd0913d18994feb28de4d0/packages/0.9.6-scoped/LocalAppearance.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/3edaf35b7640fd057acd0913d18994feb28de4d0/packages/0.9.6-scoped/LocalAppearance.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/3edaf35b7640fd057acd0913d18994feb28de4d0/packages/0.9.6-scoped/LocalAppearance.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/62cdf59d3fe8080d56370fc4bdd76393588be6e4/packages/0.9.6.1-scoped/LocalAppearance.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/62cdf59d3fe8080d56370fc4bdd76393588be6e4/packages/0.9.6.1-scoped/LocalAppearance.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/62cdf59d3fe8080d56370fc4bdd76393588be6e4/packages/0.9.6.1-scoped/LocalAppearance.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1798564706,
+    "LastUpdate": 1798565561,
     "Tags": [
       "LocalAppearance",
       "Japanese"
     ],
-    "Changelog": "0.9.6　他プレイヤー全員への固定・ランダム外見、種族・性別別の指定、自他独立のゲーム内ボイス。Glamourer の保存済み Automation を定期照合し、登録・解除に追従します。初期 OFF。画面を閉じても自動適用と自分の声は継続します。停止は /localappearance stop。外見は自動復元しません。実機の描画・発声は未確認です。許可された検証環境専用。"
+    "Changelog": "0.9.6.1　フレンド・パーティの状態変更時に外見を再送する問題と、声の復元情報を失う問題を修正しました。Glamourer の Automation 登録・解除時に手動の外見や声の変更を保護します。初期 OFF。全停止は /localappearance stop。外見の自動復元はありません。実ゲームの描画と発声は未確認です。許可された検証環境専用です。"
   }
 ]
