@@ -3,25 +3,25 @@
     "Author": "LocalAppearance",
     "Name": "LocalAppearance ｜ 外見とボイス（独立・一括検証版）",
     "InternalName": "LocalAppearance",
-    "AssemblyVersion": "0.9.7.0",
+    "AssemblyVersion": "0.9.8.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
-    "Punchline": "描画イベントで外見と声を種族・性別別に自動変更。防具の反映は選択式。初期 OFF。",
-    "Description": "/localappearance または /lookphase2 で開きます。通常版 Glamourer 1.7.1.3 が必要。Penumbra 1.7.2.1 の描画イベントに対応。他プレイヤーの保存済み Automation 指定を除外します。外見・防具は自動復元されません。ボイスは特定版のキャラクター情報を直接変更します。実機での描画・発声は未確認。許可された検証環境専用。",
+    "Punchline": "外見・ボイスをログイン時に再開。適用中のプリセット切り替えと、保存内容の編集・削除に対応。",
+    "Description": "/localappearance または /lookphase2 で開きます。初回 OFF。開始した機能は同じキャラクターの次回ログイン時に再開します。通常版 Glamourer 1.7.1.3 が必要。Penumbra 1.7.2.1 の描画イベントに対応。他プレイヤーの保存済み Automation 指定を除外します。外見・防具は自動復元されません。ボイスは特定版のキャラクター情報を直接変更します。実機での描画・発声は未確認。許可された検証環境専用。",
     "CanUnloadAsync": false,
     "AcceptsFeedback": false,
     "RepoUrl": "https://github.com/rrqhh/LocalAppearance",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/4a622f7815dc99825a9d2a114a867308c7d1f2d0/packages/0.9.7-scoped/LocalAppearance.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/4a622f7815dc99825a9d2a114a867308c7d1f2d0/packages/0.9.7-scoped/LocalAppearance.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/4a622f7815dc99825a9d2a114a867308c7d1f2d0/packages/0.9.7-scoped/LocalAppearance.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/daadbcd35dc9b7230ec95bd57add40c55aa0c57c/packages/0.9.8-scoped/LocalAppearance.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/daadbcd35dc9b7230ec95bd57add40c55aa0c57c/packages/0.9.8-scoped/LocalAppearance.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/daadbcd35dc9b7230ec95bd57add40c55aa0c57c/packages/0.9.8-scoped/LocalAppearance.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1798568901,
+    "LastUpdate": 1798571177,
     "Tags": [
       "LocalAppearance",
       "Japanese"
     ],
-    "Changelog": "0.9.7　Penumbra 1.7.2.1 の描画通知で後から来た人を優先し、エリア移動後は本人を確認して自動再開します。外見・声は変更前の種族と性別ごとに設定できます。プリセットの防具は選択式で初期 OFF。保存済みの有効な Glamourer Automation 対象者を除外します。外見と防具の自動復元はありません。実ゲームでの描画・発声は未確認です。"
+    "Changelog": "0.9.8　ログイン時に前回 ON の機能をキャラクター別に再開します。更新後は最初に一度だけ必要な機能を開始してください。外見の自動変更中に固定プリセットを選び直すと表示中の対象にも反映します。停止中にプリセットの編集・削除ができます。保存済みの有効な Glamourer Automation 対象者を除外します。外見・防具は自動復元しません。実ゲームの描画・発声は未確認です。"
   }
 ]
