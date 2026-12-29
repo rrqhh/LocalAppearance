@@ -1,10 +1,12 @@
 # LocalAppearance
 
-## 0.9.0 独立・対象限定検証版
+## 0.9.1 独立・対象限定検証版
+
+`/localappearance` で開きます。外見変更、ボイス変更、除外設定、設定の4タブです。検証版 0.9.0 を導入済みの場合、配布 URL の変更は不要です。
 
 **許可された検証環境専用です。** 通常版 Glamourer 経由で選択した人の外見を一回だけ適用し、自分・他者の既存ボイス ID を個別に変更できます。初期 OFF。実機の描画・発声は未確認です。ボイスは実行中のキャラクター情報に直接書き込むため、異常終了や変更が残るリスクがあります。外見は自動復元しません。[公式の外部ツール方針](https://jp.finalfantasyxiv.com/lodestone/topics/detail/33dc2350ac49e2155dbc0c76ed2cdd78262e2f39)を確認し、公式サービスでは使用しないでください。
 
-[0.9.0 の導入・操作・停止手順と制限事項](packages/0.9.0-scoped/Guide-ja.md) を先に確認してください。検証版専用の Dalamud リポジトリ URL は次の通りです。
+[0.9.1 の導入・操作・停止手順と制限事項](packages/0.9.1-scoped/Guide-ja.md) を先に確認してください。検証版専用の Dalamud リポジトリ URL は次の通りです。
 
 ```text
 https://raw.githubusercontent.com/rrqhh/LocalAppearance/main/repo-scoped.json
