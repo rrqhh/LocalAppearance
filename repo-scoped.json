@@ -1,27 +1,27 @@
 [
   {
     "Author": "LocalAppearance",
-    "Name": "LocalAppearance ｜ 外見とボイス（独立・対象限定検証版）",
+    "Name": "LocalAppearance ｜ 外見とボイス（独立・一括検証版）",
     "InternalName": "LocalAppearance",
-    "AssemblyVersion": "0.9.5.0",
+    "AssemblyVersion": "0.9.6.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
-    "Punchline": "自分の声とターゲットの外見を選んで1回で適用。複数人は一覧で選択。初期 OFF。",
-    "Description": "/localappearance または /lookphase2 で開きます。通常版 Glamourer 1.7.1.3・Penumbra 1.7.2.1 が必要。外見は自動復元されません。ボイスは特定版のキャラクター情報を直接変更します。実機での描画・発声は未確認。許可された検証環境専用。",
+    "Punchline": "他プレイヤーの外見・声を全員または種族・性別別に設定。自分の声は独立。初期 OFF。",
+    "Description": "/localappearance または /lookphase2 で開きます。通常版 Glamourer 1.7.1.3 が必要。外見は自動復元されません。ボイスは特定版のキャラクター情報を直接変更します。実機での描画・発声は未確認。許可された検証環境専用。",
     "CanUnloadAsync": false,
     "AcceptsFeedback": false,
     "RepoUrl": "https://github.com/rrqhh/LocalAppearance",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/9cab45c0877efc0ceff78377a75381e35670c9e3/packages/0.9.5-scoped/LocalAppearance.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/9cab45c0877efc0ceff78377a75381e35670c9e3/packages/0.9.5-scoped/LocalAppearance.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/9cab45c0877efc0ceff78377a75381e35670c9e3/packages/0.9.5-scoped/LocalAppearance.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/3edaf35b7640fd057acd0913d18994feb28de4d0/packages/0.9.6-scoped/LocalAppearance.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/3edaf35b7640fd057acd0913d18994feb28de4d0/packages/0.9.6-scoped/LocalAppearance.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/3edaf35b7640fd057acd0913d18994feb28de4d0/packages/0.9.6-scoped/LocalAppearance.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1798561158,
+    "LastUpdate": 1798564706,
     "Tags": [
       "LocalAppearance",
       "Japanese"
     ],
-    "Changelog": "0.9.5　チェック欄をなくし、声や外見を選んだ画面から1クリックで適用できるようにしました。複数人は「一覧から選ぶ」を使います。対象が変わった場合や競合時は停止します。初期 OFF。許可された検証環境専用です。実ゲームの描画・発声は未確認です。外見は自動復元されず、ボイスは異常終了や変更が残るリスクがあります。"
+    "Changelog": "0.9.6　他プレイヤー全員への固定・ランダム外見、種族・性別別の指定、自他独立のゲーム内ボイス。Glamourer の保存済み Automation を定期照合し、登録・解除に追従します。初期 OFF。画面を閉じても自動適用と自分の声は継続します。停止は /localappearance stop。外見は自動復元しません。実機の描画・発声は未確認です。許可された検証環境専用。"
   }
 ]
