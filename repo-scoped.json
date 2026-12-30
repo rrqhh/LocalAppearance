@@ -3,7 +3,7 @@
     "Author": "LocalAppearance",
     "Name": "LocalAppearance ｜ 外見とボイス（独立・一括検証版）",
     "InternalName": "LocalAppearance",
-    "AssemblyVersion": "0.9.9.2",
+    "AssemblyVersion": "0.9.9.3",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "適用中の人も全員一括・条件別に切り替え。Glamourer のデザイン名と対応防具を取り込めます。",
@@ -11,17 +11,17 @@
     "CanUnloadAsync": false,
     "AcceptsFeedback": false,
     "RepoUrl": "https://github.com/rrqhh/LocalAppearance",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/d3efe9aa09cf7b52e276467bb2c5d69a8c574d00/packages/0.9.9.2-scoped/LocalAppearance.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/d3efe9aa09cf7b52e276467bb2c5d69a8c574d00/packages/0.9.9.2-scoped/LocalAppearance.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/d3efe9aa09cf7b52e276467bb2c5d69a8c574d00/packages/0.9.9.2-scoped/LocalAppearance.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/3fd3a0635f6310b9f8f83a943a79e29b777bfdfa/packages/0.9.9.3-scoped/LocalAppearance.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/3fd3a0635f6310b9f8f83a943a79e29b777bfdfa/packages/0.9.9.3-scoped/LocalAppearance.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/3fd3a0635f6310b9f8f83a943a79e29b777bfdfa/packages/0.9.9.3-scoped/LocalAppearance.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1798614268,
+    "LastUpdate": 1798631519,
     "Tags": [
       "LocalAppearance",
       "Japanese"
     ],
-    "Changelog": "0.9.9.2　外見と自分・他プレイヤーの声の適用／停止を各欄の右端に統一。プリセットの検索、Glamourer からの追加・編集、装備の選択を改善しました。再描画のタイミングにより適用済みの人への切り替えが止まる問題も修正しました。外見と防具は停止しても残ります。実ゲームでの描画・発声は未確認です。"
+    "Changelog": "0.9.9.3　通常の PvE 戦闘中に外見の自動適用・切り替えができます。再描画直後に一部の人が次の切り替えから外れる問題を修正。「見送り・保留の内訳」を追加しました。保存済み Automation は除外します。声の復元が必要な人は戦闘終了後に再確認します。実ゲームでの描画は未確認です。"
   }
 ]
