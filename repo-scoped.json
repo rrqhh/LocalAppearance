@@ -3,25 +3,25 @@
     "Author": "LocalAppearance",
     "Name": "LocalAppearance ｜ 外見とボイス（独立・一括検証版）",
     "InternalName": "LocalAppearance",
-    "AssemblyVersion": "0.9.9.10",
+    "AssemblyVersion": "0.9.9.11",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
-    "Punchline": "PvE 戦闘中も自分と他者の声を変更。途中参加と再描画後の本人確認、Automation 除外に対応。",
-    "Description": "/localappearance または /lookphase2 で開きます。初回 OFF。開始した機能は同じキャラクターの次回ログイン時に再開します。通常版 Glamourer 1.7.1.3 が必要。Penumbra 1.7.2.1 の描画イベントに対応。保存済みの有効な Automation 指定を除外します。全員の復元は同じエリアで変更前後を記録し、本人と状態を確認できる相手のみ。停止だけでは自動復元されません。ボイスは特定版のキャラクター情報を直接変更します。実機での描画・発声は未確認。許可された検証環境専用。",
+    "Punchline": "Automation 対象の外見・防具を守りながら、自分と他者の声を独立して変更。防具切り替えと再描画確認を改善。",
+    "Description": "/localappearance または /lookphase2 で開きます。初回 OFF。開始した機能は同じキャラクターの次回ログイン時に再開します。通常版 Glamourer 1.7.1.3 が必要。Penumbra 1.7.2.1 の描画イベントに対応。Glamourer の Automation 除外は外見・防具に限定。ボイスの個別除外と競合保護は有効です。全員の復元は同じエリアで変更前後を記録し、本人と状態を確認できる相手のみ。停止だけでは自動復元されません。ボイスは特定版のキャラクター情報を直接変更します。実機での描画・発声は未確認。許可された検証環境専用。",
     "CanUnloadAsync": false,
     "AcceptsFeedback": false,
     "RepoUrl": "https://github.com/rrqhh/LocalAppearance",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/c077d6b563417e7866ca53f9f5677a3b396e23d6/packages/0.9.9.10-scoped/LocalAppearance.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/c077d6b563417e7866ca53f9f5677a3b396e23d6/packages/0.9.9.10-scoped/LocalAppearance.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/c077d6b563417e7866ca53f9f5677a3b396e23d6/packages/0.9.9.10-scoped/LocalAppearance.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/f5e83be3cf5d2e288586a26f49581d7301b8282d/packages/0.9.9.11-scoped/LocalAppearance.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/f5e83be3cf5d2e288586a26f49581d7301b8282d/packages/0.9.9.11-scoped/LocalAppearance.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/f5e83be3cf5d2e288586a26f49581d7301b8282d/packages/0.9.9.11-scoped/LocalAppearance.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1798659443,
+    "LastUpdate": 1798662265,
     "Tags": [
       "LocalAppearance",
       "Japanese"
     ],
-    "Changelog": "PvE 戦闘中に自分と他プレイヤーの声を個別に適用・停止できます。途中参加と再描画後も自動で再確認します。Glamourer の保存済み Automation は自分の声も含めて優先します。詠唱中などは新規適用を保留します。実機での発声は未確認です。復元が必要な外見は更新前に戻してください。"
+    "Changelog": "Automation 登録中の外見・防具は保護し、自分・他者の声は個別に変更できます。手動の声変更やロックは引き続き保護します。防具と染色の切り替え、ジョブ変更後の照合、再描画の遅れと一時的な応答欠落への対応を改善しました。旧版の外見を戻す場合は更新前に復元してください。ゲーム内での描画・発声は未検証です。"
   }
 ]
