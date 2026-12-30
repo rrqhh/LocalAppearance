@@ -3,25 +3,25 @@
     "Author": "LocalAppearance",
     "Name": "LocalAppearance ｜ 外見とボイス（独立・一括検証版）",
     "InternalName": "LocalAppearance",
-    "AssemblyVersion": "0.9.9.9",
+    "AssemblyVersion": "0.9.9.10",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
-    "Punchline": "PvEコンテンツ入場後の外見とボイスの再開を改善。パーティの本人確認と待機理由を表示します。",
-    "Description": "/localappearance または /lookphase2 で開きます。初回 OFF。開始した機能は同じキャラクターの次回ログイン時に再開します。通常版 Glamourer 1.7.1.3 が必要。Penumbra 1.7.2.1 の描画イベントに対応。他プレイヤーの保存済み Automation 指定を除外します。全員の復元は同じエリアで変更前後を記録し、本人と状態を確認できる相手のみ。停止だけでは自動復元されません。ボイスは特定版のキャラクター情報を直接変更します。実機での描画・発声は未確認。許可された検証環境専用。",
+    "Punchline": "PvE 戦闘中も自分と他者の声を変更。途中参加と再描画後の本人確認、Automation 除外に対応。",
+    "Description": "/localappearance または /lookphase2 で開きます。初回 OFF。開始した機能は同じキャラクターの次回ログイン時に再開します。通常版 Glamourer 1.7.1.3 が必要。Penumbra 1.7.2.1 の描画イベントに対応。保存済みの有効な Automation 指定を除外します。全員の復元は同じエリアで変更前後を記録し、本人と状態を確認できる相手のみ。停止だけでは自動復元されません。ボイスは特定版のキャラクター情報を直接変更します。実機での描画・発声は未確認。許可された検証環境専用。",
     "CanUnloadAsync": false,
     "AcceptsFeedback": false,
     "RepoUrl": "https://github.com/rrqhh/LocalAppearance",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/c26b7dca4a25e4dac2dee74dc483150fc29b6b61/packages/0.9.9.9-scoped/LocalAppearance.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/c26b7dca4a25e4dac2dee74dc483150fc29b6b61/packages/0.9.9.9-scoped/LocalAppearance.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/c26b7dca4a25e4dac2dee74dc483150fc29b6b61/packages/0.9.9.9-scoped/LocalAppearance.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/c077d6b563417e7866ca53f9f5677a3b396e23d6/packages/0.9.9.10-scoped/LocalAppearance.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/c077d6b563417e7866ca53f9f5677a3b396e23d6/packages/0.9.9.10-scoped/LocalAppearance.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/c077d6b563417e7866ca53f9f5677a3b396e23d6/packages/0.9.9.10-scoped/LocalAppearance.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1798654424,
+    "LastUpdate": 1798659443,
     "Tags": [
       "LocalAppearance",
       "Japanese"
     ],
-    "Changelog": "ダンジョン・討滅戦への入場後に、外見と自分・他者の声を再確認して再開します。別ワールドのパーティ・アライアンスも本人と所属が一致すれば候補に含めます。Automation 除外は維持。適用中の「コンテンツ内の確認」に人数と待機理由を追加。声の新規適用は戦闘終了後。実機未確認。復元記録は更新時に失われます。"
+    "Changelog": "PvE 戦闘中に自分と他プレイヤーの声を個別に適用・停止できます。途中参加と再描画後も自動で再確認します。Glamourer の保存済み Automation は自分の声も含めて優先します。詠唱中などは新規適用を保留します。実機での発声は未確認です。復元が必要な外見は更新前に戻してください。"
   }
 ]
