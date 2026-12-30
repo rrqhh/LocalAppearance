@@ -3,25 +3,25 @@
     "Author": "LocalAppearance",
     "Name": "LocalAppearance ｜ 外見とボイス（独立・一括検証版）",
     "InternalName": "LocalAppearance",
-    "AssemblyVersion": "0.9.9.5",
+    "AssemblyVersion": "0.9.9.6",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
-    "Punchline": "表示モデルを照合して外見・防具を再適用。記録のある全員を元に戻せます。",
+    "Punchline": "月夜のアトリエで外見と声を選択。混雑時の適用と一括復元は表示を待って再確認します。",
     "Description": "/localappearance または /lookphase2 で開きます。初回 OFF。開始した機能は同じキャラクターの次回ログイン時に再開します。通常版 Glamourer 1.7.1.3 が必要。Penumbra 1.7.2.1 の描画イベントに対応。他プレイヤーの保存済み Automation 指定を除外します。全員の復元は同じエリアで変更前後を記録し、本人と状態を確認できる相手のみ。停止だけでは自動復元されません。ボイスは特定版のキャラクター情報を直接変更します。実機での描画・発声は未確認。許可された検証環境専用。",
     "CanUnloadAsync": false,
     "AcceptsFeedback": false,
     "RepoUrl": "https://github.com/rrqhh/LocalAppearance",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/7e476f7f6869b1b58b4aab97a3dc6aa09ec1cc4c/packages/0.9.9.5-scoped/LocalAppearance.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/7e476f7f6869b1b58b4aab97a3dc6aa09ec1cc4c/packages/0.9.9.5-scoped/LocalAppearance.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/7e476f7f6869b1b58b4aab97a3dc6aa09ec1cc4c/packages/0.9.9.5-scoped/LocalAppearance.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/8e8a9df4b516fbf8c5eaed5cff74e7a3881acd8a/packages/0.9.9.6-scoped/LocalAppearance.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/8e8a9df4b516fbf8c5eaed5cff74e7a3881acd8a/packages/0.9.9.6-scoped/LocalAppearance.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/8e8a9df4b516fbf8c5eaed5cff74e7a3881acd8a/packages/0.9.9.6-scoped/LocalAppearance.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1798644694,
+    "LastUpdate": 1798647981,
     "Tags": [
       "LocalAppearance",
       "Japanese"
     ],
-    "Changelog": "0.9.9.5　Glamourer の受付と表示モデルの照合を分け、描画のずれや確認済みの着替えに対して再適用します。外見変更に「全員を元に戻す」を追加。今回のエリアで記録と本人を確認できる人だけが対象です。旧版の変更は復元できません。Automation・ロック・手動変更を保護します。日本語画面の配色と操作を整理しました。実ゲームの描画・発声は未確認です。"
+    "Changelog": "0.9.9.6　混雑時に描画待ちの人を後から再確認します。一括復元は表示が戻った人だけを完了に数えます。復元記録は同じエリアで本版が取得した分のみです。更新前に必要な復元を済ませてください。猫と月の新画面にプリセットカード、ボイス番号ボタン、進捗表示を追加。実ゲームでは未確認です。"
   }
 ]
