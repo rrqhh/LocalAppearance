@@ -3,7 +3,7 @@
     "Author": "LocalAppearance",
     "Name": "LocalAppearance ｜ 外見とボイス（独立・一括検証版）",
     "InternalName": "LocalAppearance",
-    "AssemblyVersion": "0.9.9.11",
+    "AssemblyVersion": "0.9.9.12",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "Automation 対象の外見・防具を守りながら、自分と他者の声を独立して変更。防具切り替えと再描画確認を改善。",
@@ -11,17 +11,17 @@
     "CanUnloadAsync": false,
     "AcceptsFeedback": false,
     "RepoUrl": "https://github.com/rrqhh/LocalAppearance",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/f5e83be3cf5d2e288586a26f49581d7301b8282d/packages/0.9.9.11-scoped/LocalAppearance.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/f5e83be3cf5d2e288586a26f49581d7301b8282d/packages/0.9.9.11-scoped/LocalAppearance.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/f5e83be3cf5d2e288586a26f49581d7301b8282d/packages/0.9.9.11-scoped/LocalAppearance.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/9dd9689567801dd186000c7b28d1b88b3c6155bc/packages/0.9.9.12-scoped/LocalAppearance.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/9dd9689567801dd186000c7b28d1b88b3c6155bc/packages/0.9.9.12-scoped/LocalAppearance.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/9dd9689567801dd186000c7b28d1b88b3c6155bc/packages/0.9.9.12-scoped/LocalAppearance.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1798662265,
+    "LastUpdate": 1798665627,
     "Tags": [
       "LocalAppearance",
       "Japanese"
     ],
-    "Changelog": "Automation 登録中の外見・防具は保護し、自分・他者の声は個別に変更できます。手動の声変更やロックは引き続き保護します。防具と染色の切り替え、ジョブ変更後の照合、再描画の遅れと一時的な応答欠落への対応を改善しました。旧版の外見を戻す場合は更新前に復元してください。ゲーム内での描画・発声は未検証です。"
+    "Changelog": "混雑時に同じ人が別の表示枠へ移った場合の重複送信と「表示一致」の人数を修正しました。Automation による再描画で元の声に戻ったことを確認できた場合、ターゲット1人の声を再び手動で変更できます。Automation 登録中の外見・防具は保護し、自分と他者の声は独立して変更できます。適用済みの外見を戻す場合は更新前に復元してください。ゲーム内での描画・発声は未確認です。"
   }
 ]
