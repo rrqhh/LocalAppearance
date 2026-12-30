@@ -3,25 +3,25 @@
     "Author": "LocalAppearance",
     "Name": "LocalAppearance ｜ 外見とボイス（独立・一括検証版）",
     "InternalName": "LocalAppearance",
-    "AssemblyVersion": "0.9.9.8",
+    "AssemblyVersion": "0.9.9.9",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
-    "Punchline": "復元を待ちながら新しい外見を適用。表示枠の変更を再確認し、対象外・描画待ち・競合保護を分けて表示します。",
+    "Punchline": "PvEコンテンツ入場後の外見とボイスの再開を改善。パーティの本人確認と待機理由を表示します。",
     "Description": "/localappearance または /lookphase2 で開きます。初回 OFF。開始した機能は同じキャラクターの次回ログイン時に再開します。通常版 Glamourer 1.7.1.3 が必要。Penumbra 1.7.2.1 の描画イベントに対応。他プレイヤーの保存済み Automation 指定を除外します。全員の復元は同じエリアで変更前後を記録し、本人と状態を確認できる相手のみ。停止だけでは自動復元されません。ボイスは特定版のキャラクター情報を直接変更します。実機での描画・発声は未確認。許可された検証環境専用。",
     "CanUnloadAsync": false,
     "AcceptsFeedback": false,
     "RepoUrl": "https://github.com/rrqhh/LocalAppearance",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/9ef52bf69027ae13c49bedae6c1b34750be0f038/packages/0.9.9.8-scoped/LocalAppearance.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/9ef52bf69027ae13c49bedae6c1b34750be0f038/packages/0.9.9.8-scoped/LocalAppearance.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/9ef52bf69027ae13c49bedae6c1b34750be0f038/packages/0.9.9.8-scoped/LocalAppearance.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/c26b7dca4a25e4dac2dee74dc483150fc29b6b61/packages/0.9.9.9-scoped/LocalAppearance.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/c26b7dca4a25e4dac2dee74dc483150fc29b6b61/packages/0.9.9.9-scoped/LocalAppearance.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/rrqhh/LocalAppearance/c26b7dca4a25e4dac2dee74dc483150fc29b6b61/packages/0.9.9.9-scoped/LocalAppearance.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1798652985,
+    "LastUpdate": 1798654424,
     "Tags": [
       "LocalAppearance",
       "Japanese"
     ],
-    "Changelog": "更新前に必要な復元を済ませてください。以前の復元記録は引き継げません。\n・「全員を元に戻す」の待機中も、新しい外見をほかの人に適用できます。待機者には復元確認後に新しい条件を判定します。\n・同じエリアで表示枠が変わっても、元の枠が空き、本人・管理値・表示を確認できた場合に限って復元します。\n・見送りを対象外、描画待ち、競合保護、防具保護などに分類しました。モデルの準備状況に応じて再確認し、描画完了通知で確認を早めます。\n・保存済みの有効なGlamourer Automation対象は引き続き除外します。実機での動作は未確認です。許可された検証環境専用です。"
+    "Changelog": "ダンジョン・討滅戦への入場後に、外見と自分・他者の声を再確認して再開します。別ワールドのパーティ・アライアンスも本人と所属が一致すれば候補に含めます。Automation 除外は維持。適用中の「コンテンツ内の確認」に人数と待機理由を追加。声の新規適用は戦闘終了後。実機未確認。復元記録は更新時に失われます。"
   }
 ]
